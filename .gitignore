@@ -1,0 +1,29 @@
+## Build output
+bin/
+obj/
+/DockerBackupAndRestore/bin/
+/DockerBackupAndRestore/obj/
+
+## User- / IDE-specific
+.vs/
+.vscode/
+*.user
+*.suo
+*.DotSettings.user
+.idea/
+
+## OS-specific
+*.log
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## Package / cache folders
+packages/
+
+## Tooling / editor metadata
+.cursor/
+
+## App-generated data
+backups/
